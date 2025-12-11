@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Development
+.env.local
+.env.development
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# Build artifacts (will be rebuilt by Vercel)
+backend/dist/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Documentation (optional - remove if you want to include)
+*.md
+
+# Scripts (not needed on Vercel)
+*.sh
+
+# Uploads directory (use cloud storage instead)
+backend/uploads/
+
+# Database (use hosted database)
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
